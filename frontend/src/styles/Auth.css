@@ -1,0 +1,161 @@
+.auth-page {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url('https://assets.nflxext.com/ffe/siteui/vlv3/ab4b0b22-2ddf-4d48-ae88-c201ae0267e2/0efe6360-4f6d-4b10-beb6-81e0762cfe81/US-en-20231030-popsignuptwoithSimpl49870-Full_width.webp') center/cover no-repeat;
+  background-color: #141414;
+}
+
+.auth-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.auth-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  padding: 20px 4%;
+}
+
+.auth-logo {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.5rem;
+  color: #e50914;
+  letter-spacing: 2px;
+}
+
+.auth-container {
+  position: relative;
+  z-index: 5;
+  width: 100%;
+  max-width: 450px;
+  padding: 0 5%;
+}
+
+.auth-card {
+  background: rgba(0, 0, 0, 0.75);
+  border-radius: 8px;
+  padding: 48px;
+}
+
+.auth-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 28px;
+}
+
+.auth-error {
+  background: #e87c03;
+  color: #ffffff;
+  padding: 12px 16px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  font-size: 0.875rem;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.auth-input-group {
+  position: relative;
+}
+
+.auth-input {
+  width: 100%;
+  padding: 20px 16px 8px;
+  background: #333;
+  border: none;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 1rem;
+  outline: none;
+  transition: background 0.2s;
+}
+
+.auth-input:focus {
+  background: #454545;
+}
+
+.auth-label {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #8c8c8c;
+  font-size: 1rem;
+  transition: all 0.15s ease;
+  pointer-events: none;
+}
+
+.auth-input:focus + .auth-label,
+.auth-input:not(:placeholder-shown) + .auth-label {
+  top: 12px;
+  font-size: 0.75rem;
+  transform: translateY(0);
+}
+
+.auth-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: #e50914;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 700;
+  margin-top: 24px;
+  transition: background-color 0.2s;
+}
+
+.auth-btn:hover {
+  background-color: #f6121d;
+}
+
+.auth-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.auth-footer {
+  margin-top: 32px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.auth-text {
+  color: #737373;
+  font-size: 1rem;
+}
+
+.auth-link {
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: text-decoration 0.2s;
+}
+
+.auth-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .auth-card {
+    padding: 32px 24px;
+    background: rgba(0, 0, 0, 0.85);
+  }
+
+  .auth-title {
+    font-size: 1.5rem;
+  }
+}

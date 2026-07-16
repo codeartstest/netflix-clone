@@ -1,0 +1,79 @@
+.movie-row {
+  padding: 0 4%;
+  margin-top: -80px;
+  position: relative;
+  z-index: 5;
+}
+
+.movie-row:first-child {
+  margin-top: 0;
+}
+
+.movie-row-title {
+  font-size: 1.375rem;
+  font-weight: 700;
+  color: #e5e5e5;
+  margin-bottom: 12px;
+}
+
+.movie-row-container {
+  position: relative;
+  overflow: visible;
+}
+
+.movie-row-posters {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  overflow-y: visible;
+  scroll-behavior: smooth;
+  padding: 40px 0;
+  scrollbar-width: none;
+}
+
+.movie-row-posters::-webkit-scrollbar {
+  display: none;
+}
+
+.scroll-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  width: 44px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 1.5rem;
+  transition: background-color 0.2s;
+}
+
+.scroll-btn:hover {
+  background-color: rgba(20, 20, 20, 0.8);
+}
+
+.scroll-btn-left {
+  left: -4%;
+  background: linear-gradient(to right, rgba(20, 20, 20, 0.7), transparent);
+}
+
+.scroll-btn-right {
+  right: -4%;
+  background: linear-gradient(to left, rgba(20, 20, 20, 0.7), transparent);
+}
+
+@media (max-width: 768px) {
+  .movie-row {
+    margin-top: -40px;
+  }
+
+  .movie-row-title {
+    font-size: 1.125rem;
+  }
+
+  .scroll-btn {
+    display: none;
+  }
+}

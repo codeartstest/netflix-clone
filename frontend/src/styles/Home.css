@@ -1,0 +1,13 @@
+.home-page {
+  min-height: 100vh;
+  background-color: #141414;
+}
+
+.home-rows {
+  position: relative;
+  z-index: 10;
+  padding-bottom: 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
