@@ -8,7 +8,7 @@ on:
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
   REGISTRY: ${{ vars.JFROG_DOCKER_REGISTRY }}
-  IMAGE_NAME: ${{ vars.JFROG_DOCKER_REGISTRY }}/<JFROG_REPO_KEY>/netflix-clone
+  IMAGE_NAME: ${{ vars.JFROG_DOCKER_REGISTRY }}/docker-dev-local/netflix-clone
 
 jobs:
   sonar-scan:
@@ -162,12 +162,12 @@ jobs:
       - name: Verify backend artifact in JFrog
         run: |
           curl -s -u "${{ vars.JFROG_USERNAME }}:${{ secrets.JFROG_PASSWORD }}" \
-            "${{ vars.JFROG_PLATFORM_URL }}/artifactory/api/storage/<JFROG_REPO_KEY>/netflix-clone-backend" || echo "Backend artifact verification attempted"
+            "${{ vars.JFROG_PLATFORM_URL }}/artifactory/api/storage/docker-dev-local/netflix-clone-backend" || echo "Backend artifact verification attempted"
 
       - name: Verify frontend artifact in JFrog
         run: |
           curl -s -u "${{ vars.JFROG_USERNAME }}:${{ secrets.JFROG_PASSWORD }}" \
-            "${{ vars.JFROG_PLATFORM_URL }}/artifactory/api/storage/<JFROG_REPO_KEY>/netflix-clone-frontend" || echo "Frontend artifact verification attempted"
+            "${{ vars.JFROG_PLATFORM_URL }}/artifactory/api/storage/docker-dev-local/netflix-clone-frontend" || echo "Frontend artifact verification attempted"
 
       - name: Verify build info published
         uses: jfrog/setup-jfrog-cli@v4
